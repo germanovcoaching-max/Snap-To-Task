@@ -1,0 +1,7 @@
+{
+  "name": "TaskSync AI: Image-to-Task Automation",
+  "description": "Snap a photo of a whiteboard, note, or document, and let our AI turn it into an organized Trello or Asana task in seconds. This app automates your workflow from picture to project, instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
